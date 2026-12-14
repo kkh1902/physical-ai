@@ -4,8 +4,8 @@
 
 | 이름 | 주소 | 라이선스 |
 |---|---|---|
-| SO-ARM100 (SO-101 하드웨어) | https://github.com/TheRobotStudio/SO-ARM100 | 확인 필요 |
-| LeRobot | https://github.com/huggingface/lerobot | 확인 필요 |
+| SO-ARM100 (SO-101 하드웨어) | https://github.com/TheRobotStudio/SO-ARM100 | Apache-2.0 |
+| LeRobot | https://github.com/huggingface/lerobot | Apache-2.0 |
 
 ## 우리 포크
 
