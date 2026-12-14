@@ -11,8 +11,8 @@
 
 | 원본 | 포크 시점 | 고치는 것 | 우리 포크 |
 |---|---|---|---|
-| huggingface/lerobot | 코드를 고칠 때 | 로봇 설정, 기록·학습 코드 | 아직 없음 |
-| TheRobotStudio/SO-ARM100 | 설계를 고칠 때 | 그리퍼, 카메라 거치대 | 아직 없음 |
+| huggingface/lerobot | 코드를 고칠 때 | 로봇 설정, 기록·학습 코드 | https://github.com/kkh1902/lerobot |
+| TheRobotStudio/SO-ARM100 | 설계를 고칠 때 | 그리퍼, 카메라 거치대 | https://github.com/kkh1902/SO-ARM100 |
 
 ## 데이터셋·모델 (Hugging Face Hub)
 
