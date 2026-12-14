@@ -1,0 +1,49 @@
+# 비밀 정보
+.env
+.env.*
+!.env.example
+
+# 데이터셋·모델 (→ Hugging Face Hub)
+datasets/
+outputs/
+wandb/
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# 영상 (→ 유튜브·클라우드)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+
+# 빌드 결과 (→ GitHub Releases)
+build/
+dist/
+*.bin
+*.elf
+*.hex
+*.uf2
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# ROS 2 작업 공간
+install/
+log/
+
+# KiCad 임시 파일
+*-backups/
+*.kicad_prl
+fp-info-cache
+
+# OS·도구
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
+.omc/
