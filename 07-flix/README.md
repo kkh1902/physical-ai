@@ -1,7 +1,7 @@
 # 07-flix — Flix (드론)
 
 - 기간: 2028.04 ~ 05
-- 공식 문서: 확인 필요
+- 공식 문서: https://github.com/okalachev/flix
 - 링크 모음: [links.md](links.md)
 
 ## 작업 일지

@@ -1,7 +1,7 @@
 # 02-lekiwi — LeKiwi → XLeRobot (이동 로봇 + 팔)
 
 - 기간: 2027.03 ~ 04
-- 공식 문서: 확인 필요
+- 공식 문서: https://github.com/SIGRobotics-UIUC/LeKiwi
 - 링크 모음: [links.md](links.md)
 
 ## 작업 일지

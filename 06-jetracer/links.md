@@ -4,7 +4,7 @@
 
 | 이름 | 주소 | 라이선스 |
 |---|---|---|
-| JetRacer + Jetson Orin Nano Super (자율주행) | 확인 필요 | 확인 필요 |
+| JetRacer | https://github.com/NVIDIA-AI-IOT/jetracer | 확인 필요 |
 
 ## 우리 포크
 

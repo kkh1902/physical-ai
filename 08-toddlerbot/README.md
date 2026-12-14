@@ -1,7 +1,7 @@
 # 08-toddlerbot — ToddlerBot (휴머노이드)
 
 - 기간: 2028.06 ~ 11
-- 공식 문서: 확인 필요
+- 공식 문서: https://arxiv.org/abs/2502.00893
 - 링크 모음: [links.md](links.md)
 
 ## 작업 일지

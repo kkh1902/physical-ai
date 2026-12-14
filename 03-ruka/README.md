@@ -1,7 +1,7 @@
 # 03-ruka — RUKA (다섯 손가락 손)
 
 - 기간: 2027.05 ~ 07
-- 공식 문서: 확인 필요
+- 공식 문서: https://ruka-hand.github.io
 - 링크 모음: [links.md](links.md)
 
 ## 작업 일지

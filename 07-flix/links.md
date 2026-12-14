@@ -4,7 +4,7 @@
 
 | 이름 | 주소 | 라이선스 |
 |---|---|---|
-| Flix (드론) | 확인 필요 | 확인 필요 |
+| Flix | https://github.com/okalachev/flix | 확인 필요 (CC BY-NC 표시 있음) |
 
 ## 우리 포크
 

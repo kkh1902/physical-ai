@@ -1,7 +1,7 @@
 # 04-mini-pupper-2 — Mini Pupper 2 (로봇 개)
 
 - 기간: 2027.08 ~ 09
-- 공식 문서: 확인 필요
+- 공식 문서: https://minipupperdocs.readthedocs.io/
 - 링크 모음: [links.md](links.md)
 
 ## 작업 일지

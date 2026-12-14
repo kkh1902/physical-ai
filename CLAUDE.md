@@ -3,7 +3,8 @@
 ## 프로젝트
 - 오픈소스 로봇 8대를 2년(2026.12 ~ 2028.12) 안에 직접 만들고, 각 로봇을 우리 버전으로 개조한다.
 - 목표: 조립 · 3D 설계/출력 · 회로 · 펌웨어 · 소프트웨어 · AI 학습을 모두 다루는 만능 로봇 엔지니어 + 로봇 콘텐츠 제작
-- 로드맵: https://claude.ai/artifact/GVW7usB2VJ4Vv9hARkr2px
+- 상세 로드맵: ROADMAP.md
+- 로드맵 아티팩트: https://claude.ai/artifact/GVW7usB2VJ4Vv9hARkr2px
 
 | 단계 | 폴더 | 로봇 | 기간 |
 |---|---|---|---|

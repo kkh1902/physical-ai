@@ -4,7 +4,7 @@
 
 | 이름 | 주소 | 라이선스 |
 |---|---|---|
-| ToddlerBot (휴머노이드) | 확인 필요 | 확인 필요 |
+| ToddlerBot | https://toddlerbot.github.io | MIT |
 
 ## 우리 포크
 

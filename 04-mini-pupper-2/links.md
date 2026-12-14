@@ -4,7 +4,7 @@
 
 | 이름 | 주소 | 라이선스 |
 |---|---|---|
-| Mini Pupper 2 (로봇 개) | 확인 필요 | 확인 필요 |
+| Mini Pupper | https://github.com/mangdangroboticsclub/mini_pupper | 확인 필요 |
 
 ## 우리 포크
 

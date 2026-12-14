@@ -4,7 +4,7 @@
 
 | 이름 | 주소 | 라이선스 |
 |---|---|---|
-| ElectronBot (데스크톱 소셜 로봇) | 확인 필요 | 확인 필요 |
+| ElectronBot | https://github.com/peng-zhihui/ElectronBot | GPL-3.0 (수정본 소스 공개 의무) |
 
 ## 우리 포크
 

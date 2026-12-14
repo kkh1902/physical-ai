@@ -1,7 +1,7 @@
 # 05-electronbot — ElectronBot (데스크톱 소셜 로봇)
 
 - 기간: 2027.10 ~ 12
-- 공식 문서: 확인 필요
+- 공식 문서: https://maker-community.github.io/electronbot-doc/
 - 링크 모음: [links.md](links.md)
 
 ## 작업 일지

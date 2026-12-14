@@ -4,7 +4,7 @@
 
 | 이름 | 주소 | 라이선스 |
 |---|---|---|
-| LeKiwi → XLeRobot (이동 로봇 + 팔) | 확인 필요 | 확인 필요 |
+| LeKiwi | https://github.com/SIGRobotics-UIUC/LeKiwi | Apache-2.0 |
 
 ## 우리 포크
 
