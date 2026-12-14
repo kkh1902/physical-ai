@@ -34,6 +34,14 @@
 |---|---|---|
 | Kevin McAleer (kevsrobots) | 매주 로봇 하나를 만들고 코드·부품·STL 공개, 롤모델 | https://www.youtube.com/kevinmcaleer28 |
 
+## 4. CAD 입문 (9~10주차, 웹 검색 2026-12-14 확인)
+
+| 자료 | 종류 | 내용 | 링크 |
+|---|---|---|---|
+| FreeCAD for Beginners - 3D Printing Basics (Make With Tech) | 유튜브 영상 (약 28분) | 설치, 구속조건, 출력용 내보내기 | https://classcentral.com/course/youtube-freecad-for-beginners-3d-printing-basics-125988 (유튜브 직접 주소 미확인) |
+| FreeCAD 1.1 튜토리얼 (Deltahedra) | 영상 (유튜브 여부 미확인) | 부품을 처음부터 모델링 | https://hackaday.com/2026/05/13/freecad-1-1-tutorial-for-beginners-who-like-clear-instructions/ |
+| FreeCAD Tutorial for 3D Printing: 8 Simple Steps | 글 | 초보자용 출력 모델링 | https://all3dp.com/2/freecad-tutorial-3d-printing/ |
+
 ## 주차별 시청 계획
 
 | 주차 | 아침 (1시간) | 출근 (1시간) |
