@@ -6,6 +6,7 @@
 - 부품 목록: [BOM.md](BOM.md)
 - 일정: [SCHEDULE.md](SCHEDULE.md)
 - 시청 목록: [VIDEOS.md](VIDEOS.md)
+- 시청 기록: [WATCHED.md](WATCHED.md)
 
 ## 설치 목록
 
