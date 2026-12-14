@@ -5,6 +5,21 @@
 - 링크 모음: [links.md](links.md)
 - 부품 목록: [BOM.md](BOM.md)
 
+## 설치 목록
+
+[LeRobot 설치 문서](https://huggingface.co/docs/lerobot/installation) 기준 (2026-12-14 확인)
+
+| 항목 | 용도 | 필요 시점 | 현재 PC |
+|---|---|---|---|
+| Python 3.12 이상 | 실행 환경 | 처음 | 3.12.3 |
+| uv | 가상 환경 | 처음 | 0.13.5 |
+| ffmpeg | 영상 처리 | 처음 | 없음 |
+| libevdev-dev, evdev | 키보드 입력 (WSL) | 처음 | 확인 필요 |
+| lerobot `[feetech]` | 모터 제어 | 조립·설정 | 없음 |
+| lerobot `[core_scripts]` | 캘리브레이션·기록·재생 | 조립·설정 | 없음 |
+| lerobot `[training]` | AI 학습 | 학습 | 없음 |
+| usbipd-win (Windows) | USB를 WSL에 연결 | 조립·설정 | 확인 필요 |
+
 ## 작업 일지
 
 | 날짜 | 한 일 | 막힌 점 | 해결 방법 |
