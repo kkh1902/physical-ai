@@ -53,6 +53,7 @@
 | 2026-12-15 | Aside CLI(v1.26.1028.2335) 설치·로그인·`aside repl` 동작 확인 (Windows) | `aside host list` 403, WSL에서 호출 가능 여부 미확인 | 로컬 사용에는 영향 없음, WSL 호출은 확인 필요 |
 | 2026-12-15 | 영상 편집 도구 조사 (CapCut·DaVinci Resolve 추천), ArtCraft 팀의 무료 오픈소스 Craft 앱(FilmCraft·PhotoCraft·ArtCraft 등) 확인, WSL ffmpeg 6.1.1 있음 확인 | 도구 후보 조사 완료, 실제 선택은 시험 후 결정 | FilmCraft로 먼저 시험, 안 맞으면 CapCut |
 | 2026-12-15 | FilmCraft 0.21.1·PhotoCraft 0.24.6 설치 (공식 GitHub msi, SHA-256 일치, `AppData\Local\Programs\ArtCraft`), `filmcraft-cli`·`photocraft-cli` 동작 확인. CADCraft는 2D 제도용이라 3D 설계는 FreeCAD 유지 | 시작 메뉴 바로가기 미확인, GoPro HEVC 영상 재생·편집 성능 미확인 | GoPro 샘플로 가져오기→내보내기 시험 |
+| 2026-12-15 | FilmCraft CLI 시험 편집 성공 (시험 영상 2개 가져오기→2클립 배치→h264 내보내기, 1080p 정확히 7초, 오디오 포함). 워크플로우를 video/WORKFLOW.md, 예제를 video/scripts/example_edit.jsonl에 저장 | PowerShell이 붙인 BOM 때문에 스크립트 오류, 노트북 내보내기 약 13fps(7초 영상에 16초) | BOM 없는 UTF-8로 저장. MCP 등록·GoPro 실영상은 다음에 시험 |
 | 2026-12-15 | 보유 장비 목록을 INVENTORY.md로 정리 | 웹캠 수량·모델, 공구 보유 미확인 | 확인 후 보완 |
 | 2026-12-15 | 공식 문서 조립 부분 읽음, 논문 목록(PAPERS.md) 작성 | 영상이 설명한 논문 미확인 | 영상 확인 후 보완 |
 | 2026-12-15 | 포크 2개(lerobot, SO-ARM100) 존재 확인 (사용자 확인) | 이 세션에서 직접 조회 불가 | 필요 시 세션에 저장소 연결 |

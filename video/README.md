@@ -1,5 +1,7 @@
 # video — 로봇 콘텐츠 영상 (촬영 · 편집 · 업로드)
 
+편집 방법(ffmpeg · FilmCraft · PhotoCraft)은 [WORKFLOW.md](WORKFLOW.md)를 본다.
+
 | 폴더 | 용도 | 깃 |
 |---|---|---|
 | plan/ | 기획안, 대본, 콘텐츠 일정 | 올림 |
