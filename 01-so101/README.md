@@ -51,7 +51,8 @@
 | 2026-12-15 | FreeCAD 무료·상업 이용 가능 확인 (LGPL-2.0-or-later, Aside CLI로 공식 사이트·위키 조회) | 위키 봇 확인 화면 | 몇 초 대기 후 재조회 |
 | 2026-12-15 | FreeCAD 26.3.0 설치 (공식 GitHub 설치 파일, SHA-256 일치, 사용자 폴더 `AppData\Local\Programs\FreeCAD 26.3`), 첫 실행 설정: 한국어·mm 단위·CAD 네비게이션·밝은 테마 | 시작 메뉴 바로가기 미확인 | 확인 후 보완 |
 | 2026-12-15 | Aside CLI(v1.26.1028.2335) 설치·로그인·`aside repl` 동작 확인 (Windows) | `aside host list` 403, WSL에서 호출 가능 여부 미확인 | 로컬 사용에는 영향 없음, WSL 호출은 확인 필요 |
-| 2026-12-15 | 영상 편집 도구 조사 (CapCut·DaVinci Resolve 추천, ArtCraft는 생성용), WSL ffmpeg 6.1.1 있음 확인 | 영상 편집 방식 미확정 | ffmpeg 거친 편집 + CapCut 마무리로 시험 |
+| 2026-12-15 | 영상 편집 도구 조사 (CapCut·DaVinci Resolve 추천), ArtCraft 팀의 무료 오픈소스 Craft 앱(FilmCraft·PhotoCraft·ArtCraft 등) 확인, WSL ffmpeg 6.1.1 있음 확인 | 도구 후보 조사 완료, 실제 선택은 시험 후 결정 | FilmCraft로 먼저 시험, 안 맞으면 CapCut |
+| 2026-12-15 | FilmCraft 0.21.1·PhotoCraft 0.24.6 설치 (공식 GitHub msi, SHA-256 일치, `AppData\Local\Programs\ArtCraft`), `filmcraft-cli`·`photocraft-cli` 동작 확인. CADCraft는 2D 제도용이라 3D 설계는 FreeCAD 유지 | 시작 메뉴 바로가기 미확인, GoPro HEVC 영상 재생·편집 성능 미확인 | GoPro 샘플로 가져오기→내보내기 시험 |
 | 2026-12-15 | 보유 장비 목록을 INVENTORY.md로 정리 | 웹캠 수량·모델, 공구 보유 미확인 | 확인 후 보완 |
 | 2026-12-15 | 공식 문서 조립 부분 읽음, 논문 목록(PAPERS.md) 작성 | 영상이 설명한 논문 미확인 | 영상 확인 후 보완 |
 | 2026-12-15 | 포크 2개(lerobot, SO-ARM100) 존재 확인 (사용자 확인) | 이 세션에서 직접 조회 불가 | 필요 시 세션에 저장소 연결 |
