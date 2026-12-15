@@ -72,6 +72,8 @@
 | 2026-12-15 | LeLab 0.1.0 설치(`uv tool`), 화면 표시 확인. 시범 비교 스크립트(software/scripts/compare_episodes.py) 작성 | Windows에서 localhost:8000 접속 안 됨 | http://127.0.0.1:8000 으로 접속 |
 | 2026-12-15 | 문서를 plan/(할 일·일정), study/(영상·논문)로 정리 | - | - |
 | 2026-12-15 | 시뮬레이션은 MuJoCo로 시작하기로 결정 (Isaac Sim은 나중). MuJoCo 4.1.0(`~/mujoco-env`) 설치, 공식 SO-101 모델(`~/SO-ARM100`)을 화면에 띄움 | - | - |
+| 2026-12-15 | 코드로 MuJoCo 속 SO-101 움직이기(software/scripts/mujoco_move.py) | 창을 닫을 때 오류로 종료되는 경우 있음 | 동작에는 영향 없음 |
+| 2026-12-15 | ROS 2 Jazzy 설치 확인 (10월에 설치된 것) | talker → listener 메시지 전달 안 됨 | 미해결, SO-101 시연에는 불필요 |
 
 ## 성공률 기록표
 
