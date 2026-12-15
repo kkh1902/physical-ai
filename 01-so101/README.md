@@ -54,6 +54,7 @@
 | 2026-12-15 | 노트북에 ffmpeg, lerobot(`~/lerobot-env`), usbipd 설치, 명령 실행 확인 | VSCode 터미널이 없는 Ubuntu-20.04를 열려고 함 | 기본 프로필을 Ubuntu-24.04로 변경 |
 | 2026-12-15 | 작업 브랜치를 main에 머지 | common/README.md, CLAUDE.md 충돌 | 양쪽 내용을 모두 살려 합침 |
 | 2026-12-15 | 공개 데이터(`lerobot/svla_so101_pickplace`) 에피소드 0 관찰, 관절 그래프 스크립트(software/scripts/plot_joints.py) 작성 | 관절 이름 뜻을 모름 | 사람 팔에 대응해 정리 |
+| 2026-12-15 | 시연 준비: USB 연결 스크립트(software/scripts/connect_usb.sh), 명령 순서표(software/DEMO.md) 작성 | 보드가 없어 실제 연결은 미확인 | 도착 후 확인 |
 
 ## 성공률 기록표
 
