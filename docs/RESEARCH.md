@@ -12,6 +12,7 @@
 | 5 | 2026-12-15 | Threads에서 반응 좋은 편집 방식 |
 | 6 | 2026-12-15 | Claude로 영상 편집·제작하는 방식 |
 | 7 | 2026-12-15 | 메카트로닉스·로봇 HW 입문서 (한국어판 중심) |
+| 8 | 2026-12-15 | 쉬운 HW 입문 자료, 보유 책 2권 확인 시도 |
 
 ---
 
@@ -139,3 +140,19 @@
 - 제가 책 내용을 읽은 것이 아니라 상품·소개 페이지의 설명만 본 것이다.
 - 다음에 할 일: 교보문고·예스24·알라딘에서 "메카트로닉스 Bolton"으로 목차 확인, Bolton 번역서의 정확한 제목과 판 확인.
 - 출처: [Modern Robotics (Northwestern)](https://hades.mech.northwestern.edu/index.php/Modern_Robotics), [알라딘 메카트로닉스 카테고리](https://www.aladin.co.kr/shop/wbrowse.aspx?CID=44829), [Samanta 책 소개(MathWorks)](https://kr.mathworks.com/academia/books/introduction-to-mechatronics-samanta.html), [Bolton 영문판(Pearson)](https://www.pearson.com/store/en-ca/p/mechatronics-electronic-control-systems-in-mechanical-and-electrical-engineering/P200000003775/9781292250977), [교보 전자책](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000011164891), [위키독스](https://wikidocs.net/book/17761)
+
+## 8. 쉬운 HW 입문 자료와 보유 책 확인 (2026-12-15)
+
+**질문:** Bolton 메카트로닉스는 어렵다. 더 쉬운 HW 입문 자료는? 그리고 보유한 책(엥지유니버스 피지컬 AI, VLA 입문)은 어떤 책인가?
+**결론:** 쉬운 후보는 실습 중심 온라인 책 2개다. 보유 책 2권은 제목·저자 없이는 검색으로 특정하지 못했다.
+
+| 자료 | 내용 | 주의 |
+|---|---|---|
+| tilnote 「센서와 모터로 시작하는 실전 로봇 만들기」 (무료 온라인) | 아두이노·ESP32·라즈베리파이로 센서, 모터 구동, 전원, 제어를 실습. 기초 회로부터 라인트레이서까지 | 종이책 아님, 품질 검증 안 됨 |
+| wikidocs 아두이노 하드웨어 코딩 입문서 | LED 켜기부터 버튼·센서·모터까지, 이론보다 실습 | 집필 중인 원고라고 표시됨 |
+
+- 입문 자료를 고를 때는 모터 드라이버(예: L298N)와 별도 전원을 다루는지 확인하는 것이 좋다고 검색 결과에서 공통으로 언급됨.
+- 보유 책: "엥지유니버스" 이름은 검색에 나오지 않았다. VLA 입문 책도 한국어 종이책으로 특정되는 것이 없었다. 비슷한 주제로 『피지컬 AI 메가 트렌드』(최홍섭·원미레, 위즈덤하우스)가 나오지만 사용자의 책인지는 확인 못 함.
+- VLA 입문 참고 자료(온라인): tilnote 「VLA와 Physical AI: 로봇의 다음 세대」, 인프런 「Physical AI 개론: 모방학습과 VLA 원리 이해」 (강의).
+- 다음에 할 일: 보유 책 표지의 제목·저자·출판사 확인, 쉬운 HW 자료는 목차를 직접 열어 보기.
+- 출처: [tilnote 센서와 모터로 시작하는 실전 로봇 만들기](https://tilnote.io/books/6a05cbbcc9380346b3cbfbdb.md), [wikidocs](https://wikidocs.net/309935), [tilnote VLA와 Physical AI](https://tilnote.io/books/6a16ebe7bbdbcae87fd743cd), [인프런 Physical AI 개론](https://www.inflearn.com/course/introduction-to-phys)
