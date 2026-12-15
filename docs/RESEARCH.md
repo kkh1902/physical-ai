@@ -156,3 +156,5 @@
 - VLA 입문 참고 자료(온라인): tilnote 「VLA와 Physical AI: 로봇의 다음 세대」, 인프런 「Physical AI 개론: 모방학습과 VLA 원리 이해」 (강의).
 - 다음에 할 일: 보유 책 표지의 제목·저자·출판사 확인, 쉬운 HW 자료는 목차를 직접 열어 보기.
 - 출처: [tilnote 센서와 모터로 시작하는 실전 로봇 만들기](https://tilnote.io/books/6a05cbbcc9380346b3cbfbdb.md), [wikidocs](https://wikidocs.net/309935), [tilnote VLA와 Physical AI](https://tilnote.io/books/6a16ebe7bbdbcae87fd743cd), [인프런 Physical AI 개론](https://www.inflearn.com/course/introduction-to-phys)
+
+- 추가 확인 (2026-12-15): 보유 책 『피지컬 AI 시스템 설계』(엥지유니버스 저, 한빛미디어)는 한빛미디어·알라딘·교보문고·예스24 페이지가 검색에 나와 실존을 확인했다. 목차는 1부 피지컬 AI 시대, 2부 핵심 아키텍처(LLM 플래닝, PaLM-E, RT 계열, VLA, 듀얼 시스템, 장면 그래프), 3부 실전 개발(행동 데이터, 시뮬레이터, 합성 데이터, 파인튜닝, 온디바이스, 지속 학습, 개발자 로드맵). 출간일은 서점별로 6/17, 6/25, 6/26으로 다르게 표기됨 (종이책·전자책 차이로 추정, 확인 못 함). 「VLA 로보틱스 입문」은 여전히 확인 못 함. 출처: [한빛미디어](https://www.hanbit.co.kr/books/B5960109847?code=B5960109847), [알라딘](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=396485688), [교보문고](https://product.kyobobook.co.kr/detail/S000220340251)
