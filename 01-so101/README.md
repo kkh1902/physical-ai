@@ -35,6 +35,7 @@
 | 2026-12-14 | 아침·출근용 시청 목록(VIDEOS.md) 작성 | 영상 길이·일부 주소 미확인 | 확인 후 보완 |
 | 2026-12-15 | CAD를 FreeCAD로 확정, 할 일 표(TODO.md) 작성 | Fusion·SolidWorks 약관 일부 미확인 | 막히면 Fusion 개인용과 비교 |
 | 2026-12-15 | 기기 사양 문서(SPECS.md) 작성 | 사양 대부분 미확인 | 확인 값 받아 채움 |
+| 2026-12-15 | 노트북 사양 반영 (i7-1165G7, WSL RAM 3.8GiB, ffmpeg 없음) | Windows 전체 RAM·GPU 미확인 | Windows 쪽 명령어로 확인 |
 
 ## 성공률 기록표
 
