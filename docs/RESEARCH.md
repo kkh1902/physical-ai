@@ -11,6 +11,7 @@
 | 4 | 2026-12-15 | 무료 AI 영상 서비스 공식 조건 6곳 (Kling 포함) |
 | 5 | 2026-12-15 | Threads에서 반응 좋은 편집 방식 |
 | 6 | 2026-12-15 | Claude로 영상 편집·제작하는 방식 |
+| 7 | 2026-12-15 | 메카트로닉스·로봇 HW 입문서 (한국어판 중심) |
 
 ---
 
@@ -119,3 +120,22 @@
 - 우리 환경 확인: WSL ffmpeg 6.1.1에 `drawtext` 필터가 있어 글자 넣기가 동작했다 (한 사례는 ffmpeg에 해당 필터가 없어 실패). 한글은 DejaVu 폰트에 없어 한글 폰트 확인 필요.
 - CapCut을 Claude Code와 직접 연동하는 방법은 찾지 못했다.
 - 출처: [Remotion 에이전트 스킬 사용법(Tella)](https://www.tella.com/blog/how-to-use-remotion-agent-skills-with-claude-code), [Claude Code로 영상 편집(Kapwing)](https://www.kapwing.com/resources/how-to-edit-videos-with-claude-code-free-ai-video-editing-skill/), [영상 편집 자동화(MindStudio)](https://www.mindstudio.ai/blog/automate-video-editing-claude-code), [Claude Code Video Toolkit](https://github.com/wilwaldon/Claude-Code-Video-Toolkit), [Claude로 숏폼 편집 워크플로(tilnote)](https://tilnote.io/pages/6af98989e798a84fdf823439), [450원 AI 쇼츠 후기(gpters)](https://www.gpters.org/nocode/post/create-ai-shorts-video-QsMbDiR0FQyvKmC), [Remotion으로 Claude를 영상 감독으로(apidog)](https://apidog.com/kr/blog/claude-code-remotion)
+
+## 7. 메카트로닉스·로봇 HW 입문서 (2026-12-15)
+
+**질문:** 제어·펌웨어·회로 등 HW 감을 잡을 수 있는 한국어 책이 있나?
+**결론:** 한 권으로 다 해결하는 책은 확인하지 못했다. 한국어로는 Bolton 「메카트로닉스」 번역서가 가장 넓게 다루는 후보이고, 기구학은 Modern Robotics 한국어판이 후보다. 둘 다 서점에서 목차 확인이 먼저다.
+
+| 분야 | 후보 | 확인된 것 | 확인 못 한 것 |
+|---|---|---|---|
+| 메카트로닉스 전반 | W. Bolton, Mechatronics (번역서) | 알라딘에 씨아이알(CIR) 2018.1 출간, 옮긴이 노태정·박희재·부광석·홍대선으로 표시 | 한글 제목, 원서 몇 판 번역인지, 교보·예스24 정보 |
+| 기구학·제어 | Modern Robotics (Lynch & Park) | 저자 소개 페이지에 "한국어판 구입 가능"이라고 안내 | 한글 제목, 출판사, 출간연도 |
+| 메카트로닉스(영문) | Samanta, Introduction to Mechatronics (Springer, 2023) | 회로·센서·액추에이터·마이크로컨트롤러(Arduino, C++)를 한 권에 다룬다고 소개 | 번역서 없음(확인 못 함), 난이도 |
+| 센서 | Regtien, Sensors for Mechatronics (Elsevier) | 센서 원리 중심 | 한국어판, 입문자 적합성 |
+| 로봇공학 개요 | 「로봇 공학의 기초와 응용」 (교보 전자책, 2025.3) | 메카트로닉스·센서를 다룬다고 소개 | 펌웨어·제어 분량, 품질 |
+
+- 한국어 "메카트로닉스 입문" 도서 목록은 검색 결과에서 거의 나오지 않았다. 알라딘 카테고리 페이지만 나왔다.
+- 위키독스 「로봇은 숙녀의 소양이기에」: 목차에 기구학, PID 제어, ROS와 임베디드가 있으나 정식 도서인지 온라인 책인지 확인 못 함.
+- 제가 책 내용을 읽은 것이 아니라 상품·소개 페이지의 설명만 본 것이다.
+- 다음에 할 일: 교보문고·예스24·알라딘에서 "메카트로닉스 Bolton"으로 목차 확인, Bolton 번역서의 정확한 제목과 판 확인.
+- 출처: [Modern Robotics (Northwestern)](https://hades.mech.northwestern.edu/index.php/Modern_Robotics), [알라딘 메카트로닉스 카테고리](https://www.aladin.co.kr/shop/wbrowse.aspx?CID=44829), [Samanta 책 소개(MathWorks)](https://kr.mathworks.com/academia/books/introduction-to-mechatronics-samanta.html), [Bolton 영문판(Pearson)](https://www.pearson.com/store/en-ca/p/mechatronics-electronic-control-systems-in-mechanical-and-electrical-engineering/P200000003775/9781292250977), [교보 전자책](https://ebook-product.kyobobook.co.kr/dig/epd/ebook/E000011164891), [위키독스](https://wikidocs.net/book/17761)
