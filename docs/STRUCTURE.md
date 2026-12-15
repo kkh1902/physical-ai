@@ -15,7 +15,7 @@
 └─ software/   PC 쪽 코드 (scripts/, configs/, notes/)
 ```
 
-- 1단계(01-so101)는 계획·학습 문서(SCHEDULE, TODO, VIDEOS, WATCHED, PAPERS)가 최상위에 함께 있다.
+- 1단계(01-so101)는 문서가 늘어 2026-12-15에 A+ 일부를 적용했다: `plan/`(TODO, SCHEDULE), `study/`(VIDEOS, WATCHED, PAPERS). 다른 로봇도 문서가 늘면 같은 방식으로 나눈다.
 - 공통 코드는 `common/`, 공통 설명 문서는 `docs/`에 둔다.
 
 ## 선택 이유 (우선순위 평가, 제 판단)

@@ -11,8 +11,8 @@ description: physical-ai 프로젝트(로봇 8대 제작)의 현재 상태와 �
 |---|---|
 | CLAUDE.md | 현재 단계, 규칙, 답변 방식 |
 | 현재 단계 폴더의 README.md | 작업 일지, 성공률 기록표 |
-| 현재 단계 폴더의 TODO.md, SCHEDULE.md | 이번 주 할 일, 주차별 일정 |
-| 현재 단계 폴더의 WATCHED.md, PAPERS.md | 시청·논문 진행 상황 |
+| 현재 단계 폴더의 plan/TODO.md, plan/SCHEDULE.md | 이번 주 할 일, 주차별 일정 |
+| 현재 단계 폴더의 study/WATCHED.md, study/PAPERS.md | 시청·논문 진행 상황 |
 | INVENTORY.md, SPECS.md | 보유 장비, 기기 사양 |
 
 오늘 날짜는 `date`로 확인하고, SCHEDULE.md의 주차와 맞춰 이번 주 목표를 찾는다.
@@ -36,4 +36,4 @@ description: physical-ai 프로젝트(로봇 8대 제작)의 현재 상태와 �
 - 설치·삭제·하드웨어 동작(모터 구동 등)은 실행 전에 확인을 받는다
 - 개인 재무 정보(급여, 생활비)는 파일에 쓰지 않는다. 필요하면 사용자에게 묻는다
 - 작업을 했다면 README.md 작업 일지에 기록하고 커밋·푸시한다 (메시지: "[01-so101] 한 일")
-- 사용자가 "봤다"고 알려준 영상은 WATCHED.md를 갱신한다
+- 사용자가 "봤다"고 알려준 영상은 study/WATCHED.md를 갱신한다

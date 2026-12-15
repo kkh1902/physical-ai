@@ -28,6 +28,7 @@
 ## 폴더 규칙
 - 단계별 폴더(01~08)는 미리 만들어 두고, 작업은 현재 단계 폴더에서 한다
 - 각 로봇 폴더: README.md(작업 일지) · links.md(포크·데이터셋 주소) · cad/ · electronics/ · firmware/ · software/
+- 문서가 늘면 plan/(TODO, SCHEDULE) · study/(VIDEOS, WATCHED, PAPERS)로 나눈다 (01-so101에 적용)
 - 위 구조는 A안으로 우선 확정 (2026-12-15), 나중에 수정 가능. 근거와 수정 조건은 docs/STRUCTURE.md
 - common/ (scripts · configs · docs · drivers · utils): 2개 이상의 로봇이 같이 쓰는 코드·설정·노하우만 둔다. 한 로봇만 쓰면 그 로봇 폴더에 둔다
 - 공통 설명 문서(설계 메모, 학습 정리)는 docs/ 에 둔다

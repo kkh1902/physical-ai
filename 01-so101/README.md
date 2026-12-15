@@ -2,13 +2,19 @@
 
 - 기간: 2026.12 ~ 2027.02
 - 공식 문서: https://huggingface.co/docs/lerobot/so101
-- 링크 모음: [links.md](links.md)
-- 부품 목록: [BOM.md](BOM.md)
-- 일정: [SCHEDULE.md](SCHEDULE.md)
-- 시청 목록: [VIDEOS.md](VIDEOS.md)
-- 시청 기록: [WATCHED.md](WATCHED.md)
-- 논문 목록: [PAPERS.md](PAPERS.md)
-- 할 일: [TODO.md](TODO.md)
+
+## 문서 찾기
+
+| 궁금한 것 | 문서 |
+|---|---|
+| 지금 할 일 | [plan/TODO.md](plan/TODO.md) |
+| 주차별 일정 | [plan/SCHEDULE.md](plan/SCHEDULE.md) |
+| 시연 명령 순서 | [software/DEMO.md](software/DEMO.md) |
+| LeRobot 명령·코드 구조 | [software/README.md](software/README.md) |
+| 볼 영상 / 본 영상 | [study/VIDEOS.md](study/VIDEOS.md) / [study/WATCHED.md](study/WATCHED.md) |
+| 논문 | [study/PAPERS.md](study/PAPERS.md) |
+| 부품 점검표 | [BOM.md](BOM.md) |
+| 원본·포크 주소 | [links.md](links.md) |
 
 ## 설치 목록
 
@@ -62,6 +68,7 @@
 | 2026-12-15 | 공개 데이터(`lerobot/svla_so101_pickplace`) 에피소드 0 관찰, 관절 그래프 스크립트(software/scripts/plot_joints.py) 작성 | 관절 이름 뜻을 모름 | 사람 팔에 대응해 정리 |
 | 2026-12-15 | 시연 준비: USB 연결 스크립트(software/scripts/connect_usb.sh), 명령 순서표(software/DEMO.md) 작성 | 보드가 없어 실제 연결은 미확인 | 도착 후 확인 |
 | 2026-12-15 | LeLab 0.1.0 설치(`uv tool`), 화면 표시 확인. 시범 비교 스크립트(software/scripts/compare_episodes.py) 작성 | Windows에서 localhost:8000 접속 안 됨 | http://127.0.0.1:8000 으로 접속 |
+| 2026-12-15 | 문서를 plan/(할 일·일정), study/(영상·논문)로 정리 | - | - |
 
 ## 성공률 기록표
 
