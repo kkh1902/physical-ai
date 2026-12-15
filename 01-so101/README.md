@@ -50,6 +50,7 @@
 | 2026-12-15 | LeRobot 명령어 순서·코드 폴더 정리 (software/README.md) | 공식 문서 접속 불가로 옵션 미확인 | 문서 확인 후 보완 |
 | 2026-12-15 | software 폴더 구조(scripts, configs, notes) 생성 | - | - |
 | 2026-12-15 | common/, docs/ 폴더 생성 | - | - |
+| 2026-12-15 | 폴더 구조 A안 우선 확정 (docs/STRUCTURE.md) | - | 문서가 늘면 A+ 검토 |
 
 ## 성공률 기록표
 
