@@ -75,6 +75,15 @@ lerobot-teleoperate \
 - 이상하게 움직이면 바로 팔로워 전원을 뺀다.
 - `my_follower`, `my_leader` 이름은 3번과 똑같이 쓴다. 다르면 캘리브레이션을 다시 하라고 나온다.
 
+## 화면으로 조작하기 (LeLab)
+
+```bash
+lelab --no-open
+```
+
+Windows 브라우저에서 http://127.0.0.1:8000 을 연다 (`localhost`로는 안 열렸다). 끌 때는 `Ctrl+C` 또는 `lelab --stop`.
+화면이 뜨는 것까지만 확인했고, 팔 연결은 아직 확인하지 않았다.
+
 ## 안 될 때
 
 | 증상 | 확인할 것 |

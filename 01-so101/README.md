@@ -61,6 +61,7 @@
 | 2026-12-15 | 작업 브랜치를 main에 머지 | common/README.md, CLAUDE.md 충돌 | 양쪽 내용을 모두 살려 합침 |
 | 2026-12-15 | 공개 데이터(`lerobot/svla_so101_pickplace`) 에피소드 0 관찰, 관절 그래프 스크립트(software/scripts/plot_joints.py) 작성 | 관절 이름 뜻을 모름 | 사람 팔에 대응해 정리 |
 | 2026-12-15 | 시연 준비: USB 연결 스크립트(software/scripts/connect_usb.sh), 명령 순서표(software/DEMO.md) 작성 | 보드가 없어 실제 연결은 미확인 | 도착 후 확인 |
+| 2026-12-15 | LeLab 0.1.0 설치(`uv tool`), 화면 표시 확인. 시범 비교 스크립트(software/scripts/compare_episodes.py) 작성 | Windows에서 localhost:8000 접속 안 됨 | http://127.0.0.1:8000 으로 접속 |
 
 ## 성공률 기록표
 
