@@ -7,6 +7,7 @@
 | 보유 장비 | [../INVENTORY.md](../INVENTORY.md) | 카메라, 배송 중 제품 |
 | 작업 규칙 | [../CLAUDE.md](../CLAUDE.md) | 폴더·저장·커밋 규칙 |
 | 조사 기록 | [RESEARCH.md](RESEARCH.md) | 도구·서비스 조사 결과를 날짜별로 누적 |
+| 지식 수준 | [KNOWLEDGE.md](KNOWLEDGE.md) | 분야별 지식 수준과 보유 책 |
 | 유튜브 가이드 | [../video/plan/YOUTUBE_GUIDE.md](../video/plan/YOUTUBE_GUIDE.md) | 채널 컨셉, 영상 규격, 편집 규칙 |
 | 영상 편집 방법 | [../video/WORKFLOW.md](../video/WORKFLOW.md) | ffmpeg·FilmCraft·PhotoCraft 사용법 |
 | 1단계 일정·시청·논문 | [../01-so101/](../01-so101/) | plan/ (TODO, SCHEDULE), study/ (VIDEOS, WATCHED, PAPERS) |
@@ -19,4 +20,3 @@
 |---|---|
 | [references/allex_folder_structure.md](references/allex_folder_structure.md) | ALLEX 모노레포 폴더 구조 (내부 정보 제외) |
 | [references/allex_study_points.md](references/allex_study_points.md) | ALLEX 구조에서 볼 것·알아야 할 용어 |
-| [KNOWLEDGE.md](KNOWLEDGE.md) | 분야별 지식 수준과 보유 책 |
