@@ -9,3 +9,9 @@
 | 1단계 일정·시청·논문 | [../01-so101/](../01-so101/) | SCHEDULE, TODO, VIDEOS, WATCHED, PAPERS |
 
 - 기존 문서는 링크가 많아 최상위에 그대로 두었다. 새로 생기는 공통 설명 문서(설계 메모, 학습 정리 등)는 이 폴더에 둔다.
+
+## 참조 자료
+
+| 문서 | 내용 |
+|---|---|
+| [references/allex_folder_structure.md](references/allex_folder_structure.md) | ALLEX 모노레포 폴더 구조 (내부 정보 제외) |
