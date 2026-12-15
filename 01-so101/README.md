@@ -7,6 +7,7 @@
 - 일정: [SCHEDULE.md](SCHEDULE.md)
 - 시청 목록: [VIDEOS.md](VIDEOS.md)
 - 시청 기록: [WATCHED.md](WATCHED.md)
+- 할 일: [TODO.md](TODO.md)
 
 ## 설치 목록
 
@@ -32,6 +33,7 @@
 | 2026-12-14 | 브레인어스 SO-ARM101 풀 세트 주문 확인, BOM을 입고 점검표로 변경 | 옵션(DIY/완조립)·기어비 미확인 | 주문 내역·매뉴얼 확인 |
 | 2026-12-14 | 하루 일과 반영한 주차별 일정(SCHEDULE.md) 작성 | 취침·주말·배송일 미확인 | 확인 후 일정 조정 |
 | 2026-12-14 | 아침·출근용 시청 목록(VIDEOS.md) 작성 | 영상 길이·일부 주소 미확인 | 확인 후 보완 |
+| 2026-12-15 | CAD를 FreeCAD로 확정, 할 일 표(TODO.md) 작성 | Fusion·SolidWorks 약관 일부 미확인 | 막히면 Fusion 개인용과 비교 |
 
 ## 성공률 기록표
 

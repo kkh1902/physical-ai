@@ -22,7 +22,7 @@
 ## 환경
 - Windows + WSL (Ubuntu), 작업 폴더: ~/projects/physical-ai
 - GPU: RTX 4060 Ti 8GB (큰 학습은 클라우드 GPU)
-- 주요 도구: LeRobot, ROS 2, Hugging Face Hub, KiCad, Fusion/FreeCAD
+- 주요 도구: LeRobot, ROS 2, Hugging Face Hub, KiCad, FreeCAD (CAD 확정, 2026-12-15)
 - USB 장치(모터 보드·웹캠)는 WSL 연결 설정(usbipd)이 필요할 수 있음
 
 ## 폴더 규칙
@@ -33,6 +33,7 @@
 
 ## 저장 위치 규칙
 - 깃에 넣는 것: 코드, 문서, KiCad 파일, 직접 수정한 STL·STEP, BOM
+- 설계는 FreeCAD 원본(.FCStd)과 STEP을 함께 저장한다 (툴을 바꿔도 쓰기 위해)
 - 깃에 넣지 않는 것: 데이터셋·모델(→ Hugging Face Hub), 영상(→ 유튜브·클라우드), 빌드 결과(→ GitHub Releases)
 - 50MB가 넘는 파일은 커밋하기 전에 먼저 물어볼 것
 - 토큰·비밀번호는 절대 커밋하지 않는다 (.env 사용)
