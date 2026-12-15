@@ -40,6 +40,12 @@
 | 2026-12-15 | 회사 컴퓨터 사양 반영 (Core Ultra 7 270K Plus, RAM 62GiB, RTX 5080 16GB) | 개인 프로젝트 사용 허용 여부 미확인 | 회사 규정 확인 |
 | 2026-12-15 | 보유 웹캠(로지텍, 증정품) BOM에 기록 | 수량·모델 미확인 | 확인 후 보완 |
 | 2026-12-15 | 보유 GoPro(HERO12로 이해) BOM에 기록 | 모델명 미확인 | 확인 후 보완 |
+| 2026-12-15 | `common/` 폴더 생성 (scripts·configs·docs, 후에 drivers·utils 추가), 원격 작업 브랜치 main에 머지 확인 | Windows git 푸시 인증 실패 | WSL git으로 푸시 (로그인은 WSL에 있음) |
+| 2026-12-15 | `video/` 폴더 생성 (plan·scripts·publish, 원본 raw·edit·out은 .gitignore) | - | - |
+| 2026-12-15 | FreeCAD 무료·상업 이용 가능 확인 (LGPL-2.0-or-later, Aside CLI로 공식 사이트·위키 조회) | 위키 봇 확인 화면 | 몇 초 대기 후 재조회 |
+| 2026-12-15 | FreeCAD 26.3.0 설치 (공식 GitHub 설치 파일, SHA-256 일치, 사용자 폴더 `AppData\Local\Programs\FreeCAD 26.3`), 첫 실행 설정: 한국어·mm 단위·CAD 네비게이션·밝은 테마 | 시작 메뉴 바로가기 미확인 | 확인 후 보완 |
+| 2026-12-15 | Aside CLI(v1.26.1028.2335) 설치·로그인·`aside repl` 동작 확인 (Windows) | `aside host list` 403, WSL에서 호출 가능 여부 미확인 | 로컬 사용에는 영향 없음, WSL 호출은 확인 필요 |
+| 2026-12-15 | 영상 편집 도구 조사 (CapCut·DaVinci Resolve 추천, ArtCraft는 생성용), WSL ffmpeg 6.1.1 있음 확인 | 영상 편집 방식 미확정 | ffmpeg 거친 편집 + CapCut 마무리로 시험 |
 | 2026-12-15 | 보유 장비 목록을 INVENTORY.md로 정리 | 웹캠 수량·모델, 공구 보유 미확인 | 확인 후 보완 |
 | 2026-12-15 | 공식 문서 조립 부분 읽음, 논문 목록(PAPERS.md) 작성 | 영상이 설명한 논문 미확인 | 영상 확인 후 보완 |
 | 2026-12-15 | 포크 2개(lerobot, SO-ARM100) 존재 확인 (사용자 확인) | 이 세션에서 직접 조회 불가 | 필요 시 세션에 저장소 연결 |
