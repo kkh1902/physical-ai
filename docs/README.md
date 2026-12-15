@@ -19,3 +19,4 @@
 |---|---|
 | [references/allex_folder_structure.md](references/allex_folder_structure.md) | ALLEX 모노레포 폴더 구조 (내부 정보 제외) |
 | [references/allex_study_points.md](references/allex_study_points.md) | ALLEX 구조에서 볼 것·알아야 할 용어 |
+| [KNOWLEDGE.md](KNOWLEDGE.md) | 분야별 지식 수준과 보유 책 |
