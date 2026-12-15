@@ -70,6 +70,7 @@
 | 2026-12-15 | 시연 준비: USB 연결 스크립트(software/scripts/connect_usb.sh), 명령 순서표(software/DEMO.md) 작성 | 보드가 없어 실제 연결은 미확인 | 도착 후 확인 |
 | 2026-12-15 | LeLab 0.1.0 설치(`uv tool`), 화면 표시 확인. 시범 비교 스크립트(software/scripts/compare_episodes.py) 작성 | Windows에서 localhost:8000 접속 안 됨 | http://127.0.0.1:8000 으로 접속 |
 | 2026-12-15 | 문서를 plan/(할 일·일정), study/(영상·논문)로 정리 | - | - |
+| 2026-12-15 | 시뮬레이션은 MuJoCo로 시작하기로 결정 (Isaac Sim은 나중). MuJoCo 4.1.0(`~/mujoco-env`) 설치, 공식 SO-101 모델(`~/SO-ARM100`)을 화면에 띄움 | - | - |
 
 ## 성공률 기록표
 
