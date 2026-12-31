@@ -41,6 +41,13 @@
 | FreeCAD for Beginners - 3D Printing Basics (Make With Tech) | 유튜브 영상 (약 28분) | 설치, 구속조건, 출력용 내보내기 | https://classcentral.com/course/youtube-freecad-for-beginners-3d-printing-basics-125988 (유튜브 직접 주소 미확인) |
 | FreeCAD 1.1 튜토리얼 (Deltahedra) | 영상 (유튜브 여부 미확인) | 부품을 처음부터 모델링 | https://hackaday.com/2026/05/13/freecad-1-1-tutorial-for-beginners-who-like-clear-instructions/ |
 | FreeCAD Tutorial for 3D Printing: 8 Simple Steps | 글 | 초보자용 출력 모델링 | https://all3dp.com/2/freecad-tutorial-3d-printing/ |
+| Creating a simple part with PartDesign (공식 위키) | 글 (약 1시간) | 스케치·Pad·Pocket 입문, 우리 첫 실습과 같은 내용 | https://wiki.freecad.org/Creating_a_simple_part_with_PartDesign |
+| Introduction to FreeCAD Part 2 (DigiKey) | 영상 (영어) | 스케치·구속조건·Part Design | https://www.digikey.com/en/maker/tutorials/2024/intro-to-freecad-part-2-sketches-constraints-and-part-design |
+| FreeCAD Complete Beginners Guide to Part Design (JOKO Engineering) | 유튜브 32편, 약 2.5시간 (2022) | Part Design 전 과정, Pocket 포함 | https://classcentral.com/course/youtube-freecad-the-2022-complete-beginners-guide-to-part-design-joko-engineering-90504 |
+| FreeCAD 영상 모음 (공식 위키, 한국어 페이지) | 영상 목록 | 제품 설계용 영상 모음 | https://wiki.freecad.org/Video_tutorials_for_product_design/ko |
+
+- 2026-12-31 추가. JOKO 영상은 2022년 제작이라 FreeCAD 1.x와 메뉴 위치가 다를 수 있음 (확인 필요)
+- 한국어 입문 영상은 검색에서 제목·채널을 확인하지 못함. 유튜브에서 "FreeCAD 1.0 입문"으로 직접 검색 필요
 
 ## 주차별 시청 계획
 

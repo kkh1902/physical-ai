@@ -11,6 +11,7 @@
 | 4 | 2026-12-15 | 무료 AI 영상 서비스 공식 조건 6곳 (Kling 포함) |
 | 5 | 2026-12-15 | Threads에서 반응 좋은 편집 방식 |
 | 6 | 2026-12-15 | Claude로 영상 편집·제작하는 방식 |
+| 7 | 2026-12-31 | FreeCAD Part Design 입문 영상·자료 |
 
 ---
 
@@ -119,3 +120,19 @@
 - 우리 환경 확인: WSL ffmpeg 6.1.1에 `drawtext` 필터가 있어 글자 넣기가 동작했다 (한 사례는 ffmpeg에 해당 필터가 없어 실패). 한글은 DejaVu 폰트에 없어 한글 폰트 확인 필요.
 - CapCut을 Claude Code와 직접 연동하는 방법은 찾지 못했다.
 - 출처: [Remotion 에이전트 스킬 사용법(Tella)](https://www.tella.com/blog/how-to-use-remotion-agent-skills-with-claude-code), [Claude Code로 영상 편집(Kapwing)](https://www.kapwing.com/resources/how-to-edit-videos-with-claude-code-free-ai-video-editing-skill/), [영상 편집 자동화(MindStudio)](https://www.mindstudio.ai/blog/automate-video-editing-claude-code), [Claude Code Video Toolkit](https://github.com/wilwaldon/Claude-Code-Video-Toolkit), [Claude로 숏폼 편집 워크플로(tilnote)](https://tilnote.io/pages/6af98989e798a84fdf823439), [450원 AI 쇼츠 후기(gpters)](https://www.gpters.org/nocode/post/create-ai-shorts-video-QsMbDiR0FQyvKmC), [Remotion으로 Claude를 영상 감독으로(apidog)](https://apidog.com/kr/blog/claude-code-remotion)
+
+## 7. FreeCAD Part Design 입문 영상·자료 (2026-12-31)
+
+**질문:** FreeCAD로 첫 부품(스케치→Pad→Pocket)을 만들 때 볼 영상은?
+
+**결론:** 공식 위키의 "Creating a simple part with PartDesign"(약 1시간)을 따라 하는 것이 가장 직접적이고, 영상은 DigiKey Part 2와 JOKO Engineering이 후보다. 한국어 영상은 찾지 못했다.
+
+| 자료 | 종류 | 비고 |
+|---|---|---|
+| 공식 위키 PartDesign 튜토리얼 | 글 | 스케치·Pad·Pocket, 약 1시간 |
+| DigiKey Intro to FreeCAD Part 2 | 영상 | 구속조건·Part Design |
+| JOKO Engineering Part Design | 유튜브 32편 | 2022년 제작, 버전 차이 가능 |
+
+- 근거: 웹 검색 2회(2026-12-31). 위키 튜토리얼 일부는 FreeCAD 0.17 기준으로 적혀 있어 1.x 메뉴와 다를 수 있다. 일부 Udemy 강의는 1.1 이상에서 달라진 점이 많아 개정했다고 밝힌다.
+- 확인 못 한 것: 영상 길이·최신 버전 호환, 한국어 영상, 우리가 쓰는 FreeCAD 26.3과의 일치 여부.
+- 반영 위치: [01-so101/study/VIDEOS.md](../01-so101/study/VIDEOS.md) 4번 CAD 입문
